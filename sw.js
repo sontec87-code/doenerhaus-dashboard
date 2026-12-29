@@ -1,9 +1,9 @@
 // Service Worker der Web-App: immer zuerst frische Daten aus dem Netz,
 // die zuletzt geladene Version nur, wenn das Handy offline ist.
 // Gespeichert wird ausschliesslich die VERSCHLUESSELTE Seite.
-const CACHE = 'ddh-v1';
+const CACHE = 'ddh-v2';
 const XLSX = 'https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js';
-const ASSETS = ['./', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
+const ASSETS = ['./', 'manifest.webmanifest', 'logo-192.png', 'logo-512.png'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil((async () => {
